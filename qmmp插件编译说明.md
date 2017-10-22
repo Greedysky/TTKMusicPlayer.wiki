@@ -1,4 +1,4 @@
-###这篇文章教你如何编译 qmmp插件。
+### 这篇文章教你如何编译 qmmp插件。
 首先你从github上下载plugin分支至本地。大概长这样子。
 ![](https://github.com/Greedysky/Resource/blob/master/3.jpg)
 
